@@ -4,6 +4,13 @@ A premium, highly stabilized, and robust implementation of an advanced agentic e
 
 ---
 
+## 🎬 Video Demonstration
+
+Watch the live walkthrough and real-world execution traces in action:
+👉 **[Watch the Demo Video on YouTube](https://youtu.be/jLDLRbBkDU4)**
+
+---
+
 ## 🌟 Key Features
 
 * **Strict Memory & Task Extraction Isolation**: Intelligently distinguishes durable facts from task commands. Extracts clean keyword indexes while ignoring imperative action noise.

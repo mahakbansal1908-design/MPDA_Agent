@@ -18,7 +18,9 @@ state/memory.json
 sandbox/
 scratch/
 usage.json
+prompts.txt
 
 # Relocated gateway symlink
 llm_gatewayV3
+
 
