@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Dynamic runtime state & artifacts
+state/artifacts/
+state/memory.json
+sandbox/
+scratch/
+usage.json
+
+# Relocated gateway symlink
+llm_gatewayV3
+
